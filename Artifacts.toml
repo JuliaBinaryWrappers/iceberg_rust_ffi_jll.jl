@@ -1,34 +1,34 @@
 [[iceberg_rust_ffi]]
 arch = "aarch64"
-git-tree-sha1 = "a53023ce517ed96976ecee815b5acf7815e3f0fd"
+git-tree-sha1 = "4ab56feedd9d52716e3cd5136823cb7e44e4e79c"
 os = "macos"
 
     [[iceberg_rust_ffi.download]]
-    sha256 = "37d46b3b98d0d48588cd055167ddbafd1f3f048b0f4d11d4f71203c276d52826"
-    url = "https://github.com/JuliaBinaryWrappers/iceberg_rust_ffi_jll.jl/releases/download/iceberg_rust_ffi-v0.8.3+0/iceberg_rust_ffi.v0.8.3.aarch64-apple-darwin.tar.gz"
+    sha256 = "b2275670b59f5bf0e90943aca75e3dc29636646ae924f1db6df6f3e59e65e019"
+    url = "https://github.com/JuliaBinaryWrappers/iceberg_rust_ffi_jll.jl/releases/download/iceberg_rust_ffi-v0.9.0+0/iceberg_rust_ffi.v0.9.0.aarch64-apple-darwin.tar.gz"
 [[iceberg_rust_ffi]]
 arch = "aarch64"
-git-tree-sha1 = "4922debd844d8ab83924bd420f219c17b578f42a"
+git-tree-sha1 = "f11f820e5b1e61ac13a6334d0b92fddcff63a4db"
 libc = "glibc"
 os = "linux"
 
     [[iceberg_rust_ffi.download]]
-    sha256 = "117dc2feed8d57015a95e5f55146753189787047428d40c21191bf16f9683796"
-    url = "https://github.com/JuliaBinaryWrappers/iceberg_rust_ffi_jll.jl/releases/download/iceberg_rust_ffi-v0.8.3+0/iceberg_rust_ffi.v0.8.3.aarch64-linux-gnu.tar.gz"
+    sha256 = "fbf52b0e4c3fe55629d7c2b731695bea0b04d465e25324a81adfbf6ee826abe5"
+    url = "https://github.com/JuliaBinaryWrappers/iceberg_rust_ffi_jll.jl/releases/download/iceberg_rust_ffi-v0.9.0+0/iceberg_rust_ffi.v0.9.0.aarch64-linux-gnu.tar.gz"
 [[iceberg_rust_ffi]]
 arch = "x86_64"
-git-tree-sha1 = "a5489576a277c9f506e42fde8abf6678943a10c5"
+git-tree-sha1 = "d637ccb00fa08a3082c561d8d478449783e7d993"
 os = "macos"
 
     [[iceberg_rust_ffi.download]]
-    sha256 = "8a5c62fdfbcc9f36c5d610876ba69f3d4f5abb89c9180ad8777a7c746d642ab8"
-    url = "https://github.com/JuliaBinaryWrappers/iceberg_rust_ffi_jll.jl/releases/download/iceberg_rust_ffi-v0.8.3+0/iceberg_rust_ffi.v0.8.3.x86_64-apple-darwin.tar.gz"
+    sha256 = "e3adcdc910277a20a3e28cf33a4ca2d808e3a08d77bee49d2ebc0d0da19dcb24"
+    url = "https://github.com/JuliaBinaryWrappers/iceberg_rust_ffi_jll.jl/releases/download/iceberg_rust_ffi-v0.9.0+0/iceberg_rust_ffi.v0.9.0.x86_64-apple-darwin.tar.gz"
 [[iceberg_rust_ffi]]
 arch = "x86_64"
-git-tree-sha1 = "de2ca59ac8b7ef410e19d7fca41b41deb39cf62f"
+git-tree-sha1 = "1d06fbb7197b2fcb3367ae6356370c7979c2d5d2"
 libc = "glibc"
 os = "linux"
 
     [[iceberg_rust_ffi.download]]
-    sha256 = "0bf16a911e81fcfe4c7580601051ce7041b9e856e4b5ec2d9a00b36fbecde5e2"
-    url = "https://github.com/JuliaBinaryWrappers/iceberg_rust_ffi_jll.jl/releases/download/iceberg_rust_ffi-v0.8.3+0/iceberg_rust_ffi.v0.8.3.x86_64-linux-gnu.tar.gz"
+    sha256 = "72efda73f696048c93b45658bd9bfca4c89ec267db9574c0cb3e105dbbeb2c0a"
+    url = "https://github.com/JuliaBinaryWrappers/iceberg_rust_ffi_jll.jl/releases/download/iceberg_rust_ffi-v0.9.0+0/iceberg_rust_ffi.v0.9.0.x86_64-linux-gnu.tar.gz"
